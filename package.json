@@ -1,0 +1,19 @@
+{
+  "name": "tone-reply-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Basic email agent: scrapes an open Gmail email with Playwright and drafts a reply in the same tone using Gemini.",
+  "scripts": {
+    "start": "node src/index.js",
+    "reply": "node src/index.js",
+    "reply:all": "node src/index.js --all",
+    "reply:send": "node src/index.js --send",
+    "watch": "node src/watch.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.52.0",
+    "dotenv": "^16.4.5",
+    "playwright": "^1.49.0"
+  }
+}
